@@ -1,0 +1,15 @@
+{
+  "builtAt": "2026-12-04T20:01:32.267Z",
+  "buildSecs": {
+    "cleanColdGoCache": 8.4,
+    "cleanWarmGoCache": 3.7
+  },
+  "sizesMB": {
+    "goRoutesBinary": 14.9,
+    "switchyardBinary": 10.4,
+    "dotNext": 67.5,
+    "dotNextServer": 22.1,
+    "nodeModulesNext": 223.6
+  },
+  "goRouteFiles": 5
+}

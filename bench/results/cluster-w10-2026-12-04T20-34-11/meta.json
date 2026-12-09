@@ -1,0 +1,30 @@
+{
+  "mode": "cluster",
+  "label": "cluster-w10",
+  "duration": "10s",
+  "runs": 3,
+  "conc": [
+    50
+  ],
+  "reportConc": [
+    1,
+    50
+  ],
+  "dbPoolSize": 1,
+  "workers": 10,
+  "gomaxprocs": null,
+  "versions": {
+    "next": "16.5.0",
+    "node": "v24.21.0",
+    "go": "go version go1.26.1 darwin/arm64",
+    "oha": "oha 1.17.0",
+    "cpu": "Apple M5",
+    "cores": 10,
+    "memGB": 16,
+    "macos": "26.7.3",
+    "docker": "29.10.1 · VM 10 CPUs / 8319438848 B",
+    "postgres": "postgres (PostgreSQL) 17.12 (Debian 17.12-1.pgdg13+1)",
+    "pgContainerLimits": "2000000000 nanoCPUs, 2147483648 B mem"
+  },
+  "startedAt": "2026-12-04T20:34:12.045Z"
+}

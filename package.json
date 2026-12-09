@@ -6,10 +6,23 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down -v",
+    "switchyard": "./scripts/build-switchyard.sh",
+    "bench": "node bench/run.mjs --mode node",
+    "bench:switchyard": "node bench/run.mjs --mode switchyard",
+    "bench:gomaxprocs1": "node bench/run.mjs --mode node --gomaxprocs 1",
+    "bench:summary": "node bench/summarize.mjs",
+    "bench:full": "bash bench/full.sh",
+    "bench:build": "node bench/build.mjs",
+    "bench:extra": "bash bench/extra.sh",
+    "db:reset": "docker compose down -v && docker compose up -d"
   },
   "dependencies": {
+    "drizzle-orm": "^0.45.4",
     "next": "16.5.0",
+    "postgres": "^4.2.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -18,6 +31,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "drizzle-kit": "^0.31.11",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
     "tailwindcss": "4.3.3",

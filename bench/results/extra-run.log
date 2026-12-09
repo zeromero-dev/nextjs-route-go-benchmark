@@ -1,0 +1,83 @@
+== 21:51:31 1/3 long runs
+== 21:51:31 resetting Postgres (fresh 100k-row seed)
+→ bench/results/node-long30s-2026-12-04T20-51-36
+server ready in 323 ms, first Go response 35.5 ms (then 1.1 ms), DB RTT 0.35 ms
+hello     ts   c=50  run 1  cores node 1.491 go 0 sy 0 oha 0.471  pg 0.6% (peak 13.3%)  host 25%
+hello     go   c=50  run 1  cores node 1.26 go 0.746 sy 0 oha 0.379  pg 0.1% (peak 0.5%)  host 31%
+hello     ts   c=50  run 2  cores node 1.489 go 0 sy 0 oha 0.473  pg 0.1% (peak 0.7%)  host 25%
+hello     go   c=50  run 2  cores node 1.246 go 0.74 sy 0 oha 0.38  pg 0% (peak 0.6%)  host 35%
+hello     ts   c=50  run 3  cores node 1.485 go 0 sy 0 oha 0.468  pg 0.1% (peak 0.6%)  host 26%
+hello     go   c=50  run 3  cores node 1.222 go 0.712 sy 0 oha 0.368  pg 0.1% (peak 1.9%)  host 36%
+get-item  ts   c=50  run 1  cores node 1.476 go 0 sy 0 oha 0.351  pg 23.9% (peak 33.1%)  host 40%
+get-item  raw  c=50  run 1  cores node 1.503 go 0 sy 0 oha 0.413  pg 16.2% (peak 17.8%)  host 44%
+get-item  go   c=50  run 1  cores node 1.174 go 1.491 sy 0 oha 0.497  pg 49.1% (peak 54.4%)  host 77%
+get-item  ts   c=50  run 2  cores node 1.491 go 0 sy 0 oha 0.359  pg 23.7% (peak 24.8%)  host 38%
+get-item  raw  c=50  run 2  cores node 1.514 go 0 sy 0 oha 0.433  pg 16.4% (peak 17.2%)  host 40%
+get-item  go   c=50  run 2  cores node 1.172 go 1.452 sy 0 oha 0.463  pg 46.9% (peak 55.4%)  host 76%
+get-item  ts   c=50  run 3  cores node 1.482 go 0 sy 0 oha 0.36  pg 23.8% (peak 24.6%)  host 37%
+get-item  raw  c=50  run 3  cores node 1.516 go 0 sy 0 oha 0.429  pg 16.2% (peak 16.9%)  host 40%
+get-item  go   c=50  run 3  cores node 1.16 go 1.415 sy 0 oha 0.447  pg 45.8% (peak 51.6%)  host 75%
+webhook   ts   c=50  run 1  cores node 1.188 go 0 sy 0 oha 0.117  pg 0.1% (peak 0.7%)  host 17%
+webhook   go   c=50  run 1  cores node 1.018 go 7.399 sy 0 oha 0.169  pg 0.1% (peak 0.5%)  host 93%
+webhook   ts   c=50  run 2  cores node 1.175 go 0 sy 0 oha 0.117  pg 0.1% (peak 0.7%)  host 18%
+webhook   go   c=50  run 2  cores node 1.009 go 7.428 sy 0 oha 0.172  pg 0.1% (peak 0.6%)  host 90%
+webhook   ts   c=50  run 3  cores node 1.178 go 0 sy 0 oha 0.119  pg 0.1% (peak 0.6%)  host 17%
+webhook   go   c=50  run 3  cores node 1.011 go 7.412 sy 0 oha 0.172  pg 0.1% (peak 0.5%)  host 91%
+done → node bench/summarize.mjs bench/results/node-long30s-2026-12-04T20-51-36
+== 22:02:57 2/3 +2 ms DB latency
+== 22:02:57 resetting Postgres (fresh 100k-row seed)
+DB round trip: median 3.03 ms, p90 3.33 ms
+→ bench/results/node-dblat2ms-2026-12-04T21-03-03
+server ready in 301 ms, first Go response 9.8 ms (then 1 ms), DB RTT 3.33 ms
+get-item  ts   c=50  run 1  cores node 1.429 go 0 sy 0 oha 0.366  pg 20.5% (peak 22.4%)  host 40%
+get-item  raw  c=50  run 1  cores node 1.457 go 0 sy 0 oha 0.451  pg 12.7% (peak 14.2%)  host 42%
+get-item  go   c=50  run 1  cores node 0.552 go 0.402 sy 0 oha 0.107  pg 17.4% (peak 32%)  host 27%
+get-item  ts   c=50  run 2  cores node 1.435 go 0 sy 0 oha 0.363  pg 19.8% (peak 21.5%)  host 38%
+get-item  raw  c=50  run 2  cores node 1.474 go 0 sy 0 oha 0.457  pg 12.8% (peak 14%)  host 42%
+get-item  go   c=50  run 2  cores node 0.561 go 0.408 sy 0 oha 0.11  pg 15.8% (peak 17.9%)  host 27%
+get-item  ts   c=50  run 3  cores node 1.439 go 0 sy 0 oha 0.358  pg 19.9% (peak 21.6%)  host 39%
+get-item  raw  c=50  run 3  cores node 1.478 go 0 sy 0 oha 0.464  pg 12.9% (peak 14.1%)  host 42%
+get-item  go   c=50  run 3  cores node 0.551 go 0.401 sy 0 oha 0.106  pg 16.6% (peak 17.6%)  host 27%
+list      ts   c=50  run 1  cores node 1.316 go 0 sy 0 oha 0.185  pg 45.5% (peak 76.8%)  host 35%
+list      raw  c=50  run 1  cores node 1.533 go 0 sy 0 oha 0.276  pg 51.5% (peak 55%)  host 41%
+list      go   c=50  run 1  cores node 0.856 go 0.984 sy 0 oha 0.153  pg 72% (peak 76.5%)  host 46%
+list      ts   c=50  run 2  cores node 1.361 go 0 sy 0 oha 0.201  pg 38.7% (peak 41%)  host 35%
+list      raw  c=50  run 2  cores node 1.527 go 0 sy 0 oha 0.275  pg 51.1% (peak 55.5%)  host 41%
+list      go   c=50  run 2  cores node 0.798 go 0.989 sy 0 oha 0.155  pg 68.4% (peak 75.9%)  host 45%
+list      ts   c=50  run 3  cores node 1.365 go 0 sy 0 oha 0.203  pg 40.9% (peak 43.8%)  host 34%
+list      raw  c=50  run 3  cores node 1.53 go 0 sy 0 oha 0.279  pg 50.5% (peak 56.9%)  host 41%
+list      go   c=50  run 3  cores node 0.789 go 0.978 sy 0 oha 0.153  pg 69.9% (peak 77.9%)  host 46%
+create    ts   c=50  run 1  cores node 0.877 go 0 sy 0 oha 0.16  pg 48.5% (peak 51.3%)  host 35%
+create    go   c=50  run 1  cores node 0.551 go 0.408 sy 0 oha 0.106  pg 35.4% (peak 40.2%)  host 30%
+create    ts   c=50  run 2  cores node 0.871 go 0 sy 0 oha 0.163  pg 46.9% (peak 51.8%)  host 35%
+create    go   c=50  run 2  cores node 0.542 go 0.403 sy 0 oha 0.108  pg 35.3% (peak 39.2%)  host 30%
+create    ts   c=50  run 3  cores node 0.877 go 0 sy 0 oha 0.164  pg 47% (peak 51.2%)  host 35%
+create    go   c=50  run 3  cores node 0.54 go 0.403 sy 0 oha 0.106  pg 34.4% (peak 40.9%)  host 30%
+update    ts   c=50  run 1  cores node 0.869 go 0 sy 0 oha 0.152  pg 53.4% (peak 58%)  host 34%
+update    go   c=50  run 1  cores node 0.558 go 0.408 sy 0 oha 0.11  pg 35.4% (peak 39.1%)  host 31%
+update    ts   c=50  run 2  cores node 0.879 go 0 sy 0 oha 0.153  pg 51.8% (peak 69.4%)  host 39%
+update    go   c=50  run 2  cores node 0.566 go 0.407 sy 0 oha 0.114  pg 35.2% (peak 38.5%)  host 30%
+update    ts   c=50  run 3  cores node 0.878 go 0 sy 0 oha 0.15  pg 51.2% (peak 55.6%)  host 35%
+update    go   c=50  run 3  cores node 0.551 go 0.406 sy 0 oha 0.111  pg 34.2% (peak 39.6%)  host 30%
+report    ts   c=1   run 1  cores node 0.714 go 0 sy 0 oha 0.005  pg 35.9% (peak 132.4%)  host 26%
+report    raw  c=1   run 1  cores node 0.74 go 0 sy 0 oha 0.006  pg 38.6% (peak 46.7%)  host 30%
+report    go   c=1   run 1  cores node 0.035 go 0.791 sy 0 oha 0.006  pg 37.9% (peak 41.9%)  host 31%
+report    ts   c=50  run 1  cores node 1.214 go 0 sy 0 oha 0.009  pg 62.1% (peak 94.6%)  host 37%
+report    raw  c=50  run 1  cores node 1.132 go 0 sy 0 oha 0.014  pg 90.7% (peak 109.8%)  host 42%
+report    go   c=50  run 1  cores node 0.109 go 2.102 sy 0 oha 0.018  pg 126.5% (peak 136%)  host 77%
+report    ts   c=1   run 2  cores node 0.724 go 0 sy 0 oha 0.005  pg 29.6% (peak 30.9%)  host 26%
+report    raw  c=1   run 2  cores node 0.733 go 0 sy 0 oha 0.006  pg 37.6% (peak 40.1%)  host 29%
+report    go   c=1   run 2  cores node 0.038 go 0.794 sy 0 oha 0.006  pg 40.1% (peak 42.8%)  host 32%
+report    ts   c=50  run 2  cores node 1.203 go 0 sy 0 oha 0.008  pg 60.8% (peak 68.8%)  host 32%
+report    raw  c=50  run 2  cores node 1.136 go 0 sy 0 oha 0.014  pg 87.8% (peak 111.8%)  host 43%
+report    go   c=50  run 2  cores node 0.106 go 1.987 sy 0 oha 0.016  pg 123.6% (peak 134.6%)  host 78%
+report    ts   c=1   run 3  cores node 0.727 go 0 sy 0 oha 0.005  pg 29.2% (peak 30.9%)  host 24%
+report    raw  c=1   run 3  cores node 0.735 go 0 sy 0 oha 0.006  pg 36.7% (peak 40%)  host 30%
+report    go   c=1   run 3  cores node 0.035 go 0.798 sy 0 oha 0.006  pg 41.6% (peak 46.2%)  host 33%
+report    ts   c=50  run 3  cores node 1.199 go 0 sy 0 oha 0.009  pg 60.3% (peak 68.9%)  host 33%
+report    raw  c=50  run 3  cores node 1.129 go 0 sy 0 oha 0.012  pg 84.9% (peak 118.9%)  host 43%
+report    go   c=50  run 3  cores node 0.109 go 1.957 sy 0 oha 0.016  pg 125.5% (peak 142.9%)  host 78%
+done → node bench/summarize.mjs bench/results/node-dblat2ms-2026-12-04T21-03-03
+DB round trip: median 0.17 ms, p90 0.41 ms
+== 22:12:51 3/3 GOEXPERIMENT=jsonv2
+== restoring default build

@@ -1,0 +1,29 @@
+== 22:14:14 GOEXPERIMENT=jsonv2
+	build	GOEXPERIMENT=jsonv2
+== 22:14:17 resetting Postgres (fresh 100k-row seed)
+→ bench/results/node-jsonv2-2026-12-04T21-14-22
+server ready in 309 ms, first Go response 423.7 ms (then 2.9 ms), DB RTT 0.34 ms
+list      ts   c=50  run 1  cores node 1.48 go 0 sy 0 oha 0.251  pg 53.1% (peak 96%)  host 46%
+list      raw  c=50  run 1  cores node 1.479 go 0 sy 0 oha 0.269  pg 63.3% (peak 70.3%)  host 42%
+list      go   c=50  run 1  cores node 1.587 go 2.555 sy 0 oha 0.352  pg 115.9% (peak 146.8%)  host 86%
+list      ts   c=50  run 2  cores node 1.467 go 0 sy 0 oha 0.25  pg 46.2% (peak 52.8%)  host 44%
+list      raw  c=50  run 2  cores node 1.473 go 0 sy 0 oha 0.273  pg 62.6% (peak 68.3%)  host 40%
+list      go   c=50  run 2  cores node 1.576 go 2.527 sy 0 oha 0.358  pg 113.7% (peak 147.9%)  host 85%
+list      ts   c=50  run 3  cores node 1.455 go 0 sy 0 oha 0.25  pg 46.3% (peak 49.8%)  host 42%
+list      raw  c=50  run 3  cores node 1.47 go 0 sy 0 oha 0.258  pg 61% (peak 68%)  host 41%
+list      go   c=50  run 3  cores node 1.57 go 2.515 sy 0 oha 0.359  pg 113.9% (peak 127%)  host 84%
+create    ts   c=50  run 1  cores node 1.373 go 0 sy 0 oha 0.355  pg 56.7% (peak 75.4%)  host 49%
+create    go   c=50  run 1  cores node 1.102 go 1.233 sy 0 oha 0.358  pg 91.6% (peak 111.6%)  host 79%
+create    ts   c=50  run 2  cores node 1.362 go 0 sy 0 oha 0.347  pg 53.5% (peak 58.3%)  host 51%
+create    go   c=50  run 2  cores node 1.101 go 1.224 sy 0 oha 0.352  pg 90.8% (peak 112%)  host 79%
+create    ts   c=50  run 3  cores node 1.367 go 0 sy 0 oha 0.344  pg 53% (peak 58.6%)  host 51%
+create    go   c=50  run 3  cores node 1.113 go 1.253 sy 0 oha 0.376  pg 92% (peak 98%)  host 73%
+webhook   ts   c=50  run 1  cores node 1.179 go 0 sy 0 oha 0.11  pg 0.1% (peak 0.6%)  host 19%
+webhook   go   c=50  run 1  cores node 1.107 go 6.408 sy 0 oha 0.231  pg 0.1% (peak 0.2%)  host 84%
+webhook   ts   c=50  run 2  cores node 1.193 go 0 sy 0 oha 0.114  pg 1.5% (peak 12%)  host 18%
+webhook   go   c=50  run 2  cores node 1.105 go 6.348 sy 0 oha 0.231  pg 0.2% (peak 0.8%)  host 84%
+webhook   ts   c=50  run 3  cores node 1.2 go 0 sy 0 oha 0.116  pg 0.1% (peak 0.3%)  host 17%
+webhook   go   c=50  run 3  cores node 1.122 go 6.396 sy 0 oha 0.235  pg 0.1% (peak 0.7%)  host 85%
+done → node bench/summarize.mjs bench/results/node-jsonv2-2026-12-04T21-14-22
+== 22:18:44 done: bench/results/node-long30s-2026-12-04T20-51-36 bench/results/node-dblat2ms-2026-12-04T21-03-03 bench/results/node-jsonv2-2026-12-04T21-14-22 (baseline bench/results/node-2026-12-04T20-01-32)
+== restoring default build
