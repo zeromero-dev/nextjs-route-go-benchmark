@@ -47,3 +47,6 @@ next-env.d.ts
 # post assets (video, LinkedIn copy) live outside the repo
 /video/
 /brag-output/
+
+# internal notes
+/docs/HANDOFF.md
